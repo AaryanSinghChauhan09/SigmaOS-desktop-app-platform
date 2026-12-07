@@ -1,30 +1,20 @@
-use desktop_app_platform::Component;
+use desktop_app_platform::{DesktopPlatform, TrayItem, TrayStatus};
 
 #[test]
-fn test_component_lifecycle_aaa() {
-    let mut c = Component::new();
-    assert!(!c.is_ready());
-    c.init().unwrap();
-    assert!(c.is_ready());
-}
-
-#[test]
-fn test_run_requires_init_aaa() {
-    let c = Component::new();
-    assert!(c.run().is_err());
-}
-
-#[test]
-fn test_run_after_init_aaa() {
-    let mut c = Component::new();
-    c.init().unwrap();
-    assert!(c.run().is_ok());
-}
-
-#[test]
-fn test_reset_then_run_fails_aaa() {
-    let mut c = Component::new();
-    c.init().unwrap();
-    c.reset();
-    assert!(c.run().is_err());
+fn platform_tray_and_clipboard_integration() {
+    // Arrange
+    let mut p = DesktopPlatform::new();
+    p.register_tray_item(TrayItem {
+        bus_name: "org.test.Tray-1".into(),
+        title: "Net".into(),
+        icon_name: "network".into(),
+        status: TrayStatus::Active,
+        needs_attention: false,
+    })
+    .unwrap();
+    // Act
+    let tok = p.set_clipboard("term", vec!["text/plain".into()]).unwrap();
+    // Assert
+    assert_eq!(p.tray_items().len(), 1);
+    assert_eq!(p.clipboard_token_for("text/plain"), Some(tok));
 }
