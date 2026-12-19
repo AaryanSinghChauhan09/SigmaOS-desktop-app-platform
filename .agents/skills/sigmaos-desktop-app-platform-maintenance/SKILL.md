@@ -1,6 +1,6 @@
 ---
 name: sigmaos-desktop-app-platform-maintenance
-description: Maintain SigmaOS-desktop-app-platform (system): Desktop app platform: .desktop entries, MIME, launcher, tray, clipboard integration
+description: "Maintain SigmaOS-desktop-app-platform (system): Desktop app platform: .desktop entries, MIME, launcher, tray, clipboard integration"
 ---
 
 # SigmaOS-desktop-app-platform Maintenance & Parity Skill
