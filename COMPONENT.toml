@@ -7,7 +7,7 @@ description = "Desktop app platform: .desktop entries, MIME, launcher, tray, cli
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-desktop-app-platform"]
 depends_on = []
 
 [maturity]
