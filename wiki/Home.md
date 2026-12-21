@@ -4,7 +4,7 @@ Desktop app platform: .desktop entries, MIME, launcher, tray, clipboard integrat
 
 ## Overview
 
-`SigmaOS-desktop-app-platform` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-desktop-app-platform` — Desktop app platform: .desktop entries, MIME, launcher, tray, clipboard integration. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
