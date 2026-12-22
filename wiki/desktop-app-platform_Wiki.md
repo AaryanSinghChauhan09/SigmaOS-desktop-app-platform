@@ -4,7 +4,7 @@ Desktop app platform: .desktop entries, MIME, launcher, tray, clipboard integrat
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-desktop-app-platform`
 - **Maturity:** Implemented
 - **Language:** rust
 
