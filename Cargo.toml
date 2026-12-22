@@ -3,7 +3,7 @@ name = "SigmaOS-desktop-app-platform"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS desktop_app_platform component"
+description = "Desktop app platform: .desktop entries, MIME, launcher, tray, clipboard integration"
 
 [lib]
 name = "desktop_app_platform"
