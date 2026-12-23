@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-desktop-app-platform` code, tests, ma
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-desktop-app-platform" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
