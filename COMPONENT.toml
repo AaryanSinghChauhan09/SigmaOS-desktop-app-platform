@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "Desktop app platform: .desktop entries, MIME, launcher, tray, clipboard integration"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
