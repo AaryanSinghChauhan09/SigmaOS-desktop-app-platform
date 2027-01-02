@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-desktop-app-platform"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_desktop_app_platform" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-desktop-app-platform" \
         "${STAGE}/usr/bin/sigmaos-desktop-app-platform"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-desktop-app-platform/copyright"
