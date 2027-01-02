@@ -2,6 +2,7 @@
 
 - [Home](Home.md)
 - [desktop-app-platform_Wiki](desktop-app-platform_Wiki.md) — SigmaOS-desktop-app-platform Component Wiki
+- [Development-Plan](Development-Plan.md) — SigmaOS-desktop-app-platform — Development Plan
 
 ## Fleet
 
